@@ -1,0 +1,16 @@
+[workspace]
+members=["crates/core","crates/capture","crates/ui"]
+resolver="3"
+
+[workspace.package]
+version="1.0.0"
+edition="2024"
+license-file="LICENSE"
+
+[workspace.dependencies]
+image={version="0.25", default-features=false, features=["jpeg","png"]}
+scope-core={path="crates/core"}
+
+[profile.dev]
+debug=0
+
