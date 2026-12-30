@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Icon=alphascope
+Name=AlphaScope
+Exec=alphascope
+Terminal=false
+Categories=Science;Photography;
